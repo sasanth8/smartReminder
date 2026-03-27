@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "881797428520",
+    "project_id": "smartreminder-fab7c",
+    "storage_bucket": "smartreminder-fab7c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:881797428520:android:e49faaed84f9a6f8f24c1d",
+        "android_client_info": {
+          "package_name": "com.smartreminder"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCJ1sE7LITUE366gNUG0MxVLclavRsaPbw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

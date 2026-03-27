@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/md_theme_light_primaryContainer">
+
+    <ImageView
+        android:id="@+id/ivAlarmIcon"
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        android:layout_marginTop="100dp"
+        android:src="@android:drawable/ic_lock_idle_alarm"
+        app:tint="@color/md_theme_light_primary"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/tvAlarmTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="32dp"
+        android:layout_marginTop="32dp"
+        android:gravity="center"
+        android:textColor="@color/md_theme_light_onPrimaryContainer"
+        android:textSize="32sp"
+        android:textStyle="bold"
+        tools:text="Task Title"
+        app:layout_constraintTop_toBottomOf="@+id/ivAlarmIcon" />
+
+    <TextView
+        android:id="@+id/tvAlarmDesc"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="32dp"
+        android:layout_marginTop="16dp"
+        android:gravity="center"
+        android:textColor="@color/md_theme_light_primary"
+        android:textSize="20sp"
+        tools:text="Time to complete your task!"
+        app:layout_constraintTop_toBottomOf="@+id/tvAlarmTitle" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnDismiss"
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:layout_marginHorizontal="32dp"
+        android:layout_marginBottom="64dp"
+        android:text="DISMISS"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        app:cornerRadius="35dp"
+        app:backgroundTint="@color/md_theme_light_primary"
+        app:layout_constraintBottom_toBottomOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
